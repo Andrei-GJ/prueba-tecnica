@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(120deg, #2e8b57 0%, #1e293b 100%);
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #fff;
+}
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(30,41,59,0.85);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #0005;
+  padding: 2em 2em 2em 2em;
+}
+h1 {
+  text-align: center;
+  font-size: 2.2em;
+  margin-bottom: 0.5em;
+  letter-spacing: 1px;
+}
+p {
+  text-align: center;
+  font-size: 1.1em;
+  margin-bottom: 2em;
+}
+.card {
+  background: #222c;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0002;
+  padding: 1.5em;
+  margin-top: 1em;
+  animation: fadeIn 0.7s;
+}
+.json-box {
+  background: #181818;
+  color: #e0e0e0;
+  border-radius: 8px;
+  padding: 1em;
+  max-height: 350px;
+  overflow: auto;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  font-size: 1rem;
+}
+.fade-in {
+  animation: fadeIn 0.7s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
